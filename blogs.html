@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+  <title> X-Capital Investment Co. LTD</title>
+  <meta name="description" content="" />
+  <meta name="keywords" content="" />
+
+  <!-- Favicons -->
+  <link rel="icon" type="image/x-icon" href="assets/img/title_logo.png">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link href="image/bg-card-02.png" rel="apple-touch-icon" />
+
+  <!-- Add inside <head> if using CDN -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com" rel="preconnect" />
+  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Raleway:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Nunito:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.0.0/dist/css/bootstrap.min.css" integrity="sha384-Gn5384xqQ1aoWXA+058RXPxPg6fy4IWvTNh0E263XmFcJlSAwiGgFAW/dAiS6JXm" crossorigin="anonymous">
+
+  <!-- Vendor CSS Files -->
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet" />
+  <link href="assets/vendor/aos/aos.css" rel="stylesheet" />
+  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet" />
+  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet" />
+
+  <!-- Main CSS File -->
+  <link href="assets/css/main.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous" />
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+    crossorigin="anonymous"></script>
+
+  <!-- <link rel="stylesheet" href="css/styles.css" /> -->
+  <script src="https://kit.fontawesome.com/your-fontawesome-kit.js" crossorigin="anonymous"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body class="index-page">
+  <header id="header" class="header d-flex align-items-center sticky-top">
+    <div class="container position-relative d-flex align-items-center">
+        <a href="index.html" class="d-flex align-items-center me-auto" style="width: 400px;">
+            <img src="assets/img/Logo_X_Capitalw.png" style="width: 60%" alt="" />
+        </a>
+
+        <nav id="navmenu" class="navmenu text-decoration-none">
+            <ul style="gap: 20px;">
+                <li><a href="index.html" style="font-size: 1rem;">Home</a></li>
+                <li class="dropdown">
+                    <a href="#" style="font-size: 1rem;">
+                        <span>INVESTMENT SECTOR</span>
+                        <i class="bi bi-chevron-down toggle-dropdown"></i>
+                    </a>
+                    <ul>
+                        <li><a href="#">Digital Economics</a></li>
+                        <li><a href="#">Real Estate</a></li>
+                        <li><a href="#">Education</a></li>
+                        <li><a href="#">Financial</a></li>
+                        <li><a href="#">Agriculture</a></li>
+                    </ul>
+                </li>
+                <li><a href="blogs.html" style="font-size: 1rem;">blogs</a></li>
+                <li><a href="about-us.html" style="font-size: 1rem;">About Us</a></li>
+                <li><a href="contact.html" style="font-size: 1rem;">Contact</a></li>
+            </ul>
+            <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
+        </nav>
+         <!-- Flage Language -->
+        <div class="header-social-links">
+            <a href="switchLang/en" class="flag" id="englishFlag">
+                <img src="assets/img/Flag_of_the_United_Kingdom_(1-2).svg (1).png" width="25px" alt="">
+            </a>
+
+            <a href="switchLang/zh" class="twitter" id="chinaFlag">
+                <img src="assets/img/China.flag.png" width="25px" alt="">
+            </a>
+        </div>
+    </div>
+</header>
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+<script>
+  $(document).ready(function () {
+    $('#englishFlag').on('click', function (e) {
+      e.preventDefault();
+      let switchLangUrl = $(this).attr('href');
+      console.log("Switch URL: " + switchLangUrl);
+      $.get(switchLangUrl, function () {
+        window.location.href = "english";
+      }).fail(function () {
+        alert('Please wait a moment');
+      });
+    });
+
+    $('#chinaFlag').on('click', function (e) {
+      e.preventDefault();
+      let switchLangUrl = $(this).attr('href');
+      console.log("Switch URL: " + switchLangUrl);
+      $.get(switchLangUrl, function () {
+        window.location.href = "china";
+      }).fail(function () {
+        alert('Please wait a moment');
+      });
+    });
+
+  });
+</script>
+
+  
+<div class="tag page-center mt-3"
+style="display: flex; justify-content:start; padding:10px 15px; background: rgb(191,191,191);
+background: linear-gradient(90deg, rgba(191,191,191,1) 0%, rgba(198,198,198,1) 65%, rgba(251,251,251,1) 100%);">
+<a href="#" class="text-decoration-none me-2 " style="color: #FFFFFFFF">Home</a> <span
+    class="text-white">/</span>
+<a href="blogs.html" class="text-decoration-none ms-2 text-black">blogs</a>
+</div>
+<style>
+    body {
+        background: linear-gradient(to bottom, #f8f9fa, #e9ecef);
+        font-family: 'Arial', sans-serif;
+    }
+    .news-card {
+        border-radius: 15px;
+        overflow: hidden;
+        transition: transform 0.3s, box-shadow 0.3s;
+        background: white;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    }
+    .news-card:hover {
+        transform: scale(1.05);
+        box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+    }
+    .news-card img {
+        width: 100%;
+        height: 200px;
+        object-fit: cover;
+    }
+    .badge-new {
+        position: absolute;
+        top: 10px;
+        left: 10px;
+        background: #dc3545;
+        color: white;
+        padding: 5px 10px;
+        border-radius: 5px;
+        font-size: 14px;
+    }
+    .search-bar {
+        max-width: 400px;
+        border-radius: 30px;
+        padding-left: 40px;
+        box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+    }
+    .search-container {
+        position: relative;
+        max-width: 400px;
+        margin: 0 auto;
+    }
+    .search-icon {
+        position: absolute;
+        top: 50%;
+        left: 15px;
+        transform: translateY(-50%);
+        color: gray;
+    }
+    .read-more {
+        color: #007bff;
+        text-decoration: none;
+        font-weight: bold;
+        transition: 0.3s;
+    }
+    .read-more:hover {
+        text-decoration: underline;
+        color: #0056b3;
+    }
+</style>
+<div class="page-center mt-5" >
+    <div class="text-center">
+        <h2 class="fw-bold text-uppercase" style="color: #af873c;">Latest News</h2>
+        <p class="text-muted">Stay informed with our latest updates</p>
+    </div>
+    <div class="row mb-1 justify-center mx-auto align-center" id="newsContainer" style="background: #000000; padding:20px; border-radius: 10px;">
+        <h3 class="text-white p-6">Activity</h3>
+        <hr style="color:#7c7c7c">
+                <div class="col-md-4 col-sm-6 mb-4 news-item">
+            <div class="card news-card rounded-lg border-black">
+                <div class="position-relative">
+                    <span class="badge-new" style="background: #af873c">New</span>
+                    <img src="images/2025200607061403-1.jpg" class="card-img-top" alt="News Image">
+                </div>
+                <div class="card-body">
+                    <h5 class="card-title">
+                                                Cambodia and China deepen cultural cooperation and... <!-- Display Chinese title -->
+                    
+                    </h5>
+                    <p class="card-text text-muted">
+                                                [News from this newspaper] On the morning of June 19, the Secretary of State of...
+                                        </p>
+                    <a href="takeaction-detail/12" class="read-more text-white bg-black">Read More →</a>
+                </div>
+            </div>
+        </div>
+                <div class="col-md-4 col-sm-6 mb-4 news-item">
+            <div class="card news-card rounded-lg border-black">
+                <div class="position-relative">
+                    <span class="badge-new" style="background: #af873c">New</span>
+                    <img src="images/202606090809271747363828_7.jpg" class="card-img-top" alt="News Image">
+                </div>
+                <div class="card-body">
+                    <h5 class="card-title">
+                                                X Capital Investment, signs a MoU with Manson Life... <!-- Display Chinese title -->
+                    
+                    </h5>
+                        <p class="card-text text-muted">
+                            X Capital Investment, signs a MoU with Manson Life on the Morning of August 23,...
+                        </p>
+                    <a href="takeaction-detail/11" class="read-more text-white bg-black">Read More →</a>
+                </div>
+            </div>
+        </div>
+                <div class="col-md-4 col-sm-6 mb-4 news-item">
+            <div class="card news-card rounded-lg border-black">
+                <div class="position-relative">
+                    <span class="badge-new" style="background: #af873c">New</span>
+                    <img src="images/1744965803_1-1.jpg" class="card-img-top" alt="News Image">
+                </div>
+                <div class="card-body">
+                    <h5 class="card-title">
+                         X Capital Investment, signs a Memorandum of Unders... <!-- Display Chinese title -->
+                    
+                    </h5>
+                    <p class="card-text text-muted">
+                                                On the afternoon of October 22, 2024, APSARA Authority and X Capital Investment...
+                    </p>
+                    <a href="takeaction-detail/7" class="read-more text-white bg-black">Read More →</a>
+                </div>
+            </div>
+        </div>
+                <div class="col-md-4 col-sm-6 mb-4 news-item">
+            <div class="card news-card rounded-lg border-black">
+                <div class="position-relative">
+                    <span class="badge-new" style="background: #af873c">New</span>
+                    <img src="images/202606090809281747362824_1.jpg" class="card-img-top" alt="News Image">
+                </div>
+                <div class="card-body">
+                    <h5 class="card-title">
+                                                X Capital Investment Co., Ltd. Visited the company... <!-- Display Chinese title -->
+                    
+                    </h5>
+                    <p class="card-text text-muted">
+                                                Monday, August 20, 2024 Delegation the Cambodia-China Friendship Collaboration A...
+                                        </p>
+                    <a href="takeaction-detail/6" class="read-more text-white bg-black">Read More →</a>
+                </div>
+            </div>
+        </div>
+        
+    </div>
+</div>
+
+ <footer id="footer" class="footer dark-background">
+  <div class="container footer-top">
+    <div class="row gy-4">
+      
+      <!-- About Column -->
+      <div class="col-lg-4 col-md-6 footer-about">
+        <a href="index.html" class="logo d-flex align-items-center">
+          <span class="sitename">X CAPITAL INVESTMENT Co., Ltd.</span>
+        </a>
+        <hr class="footer-divider">
+        <div class="footer-contact">
+          <p class="justify-text">
+            As a Private Limited Company, X CAPITAL INVESTMENT CO., LTD. is initially composed of the shareholders specified in our articles of incorporation. We may welcome additional members in the future. Our company’s legal structure ensures compliance with Cambodian commercial regulations and maintains transparency in our operations.
+          </p>
+        </div>
+        <div class="social-links d-flex gap-3 mt-4">
+          <a href="#" class="fs-2" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+          <a href="#" class="fs-2" aria-label="WeChat"><i class="bi bi-wechat"></i></a>
+          <a href="#" class="fs-2" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+        </div>
+      </div>
+
+      <!-- Information Column (Widened to col-lg-4 for address & email) -->
+      <div class="col-lg-4 col-md-6 footer-links">
+        <h4>Information</h4>
+        <hr class="footer-divider">
+        <ul class="list-unstyled">
+          <li class="mb-2">
+            <a href="tel:+85523868989" class="fs-6 d-flex align-items-center">
+              <img src="assets/img/icons8-phone-50.png" class="footer-icon" alt="Phone">
+              <span>+855 23 86 89 89</span>
+            </a>
+          </li>
+          <li class="mb-2">
+            <a href="mailto:info@xci.com.kh" class="fs-6 d-flex align-items-center">
+              <img src="assets/img/icons8-mail-48.png" class="footer-icon" alt="Email">
+              <span>info@xci.com.kh</span>
+            </a>
+          </li>
+          <li>
+            <a href="#" class="fs-6 d-flex align-items-start">
+              <img src="assets/img/icons8-location-50.png" class="footer-icon mt-1" alt="Location">
+              <span>#190, St. 51, Sangkat Beoung Keng Kang 1, Khan Beoung Keng Kang, Phnom Penh, Cambodia.</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Top Links Column -->
+      <div class="col-lg-2 col-md-6 footer-links">
+        <h4>Top Links</h4>
+        <hr class="footer-divider">
+        <ul class="list-unstyled">
+          <li><a href="#">Project Investment</a></li>
+          <li><a href="#">Contact Us</a></li>
+          <li><a href="#">Our Service</a></li>
+        </ul>
+      </div>
+
+      <!-- Our Terms Column (Adjusted to col-lg-2) -->
+      <div class="col-lg-2 col-md-6 footer-links">
+        <h4>Our Terms</h4>
+        <hr class="footer-divider">
+        <ul class="list-unstyled">
+          <li><a href="#">Terms &amp; Conditions</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Site Maps</a></li>
+        </ul>
+      </div>
+
+    </div>
+  </div>
+</footer>
+
+  <!-- Scroll Top -->
+  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i
+      class="bi bi-arrow-up-short"></i></a>
+
+  <!-- Preloader -->
+  <div id="preloader"></div>
+
+  <!-- Vendor JS Files -->
+
+
+  <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/vendor/php-email-form/validate.js"></script>
+  <script src="assets/vendor/aos/aos.js"></script>
+  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
+  <script src="assets/vendor/imagesloaded/imagesloaded.pkgd.min.js"></script>
+  <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
+  <script src="assets/vendor/waypoints/noframework.waypoints.js"></script>
+  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/popper.js@1.12.9/dist/umd/popper.min.js" integrity="sha384-ApNbgh9B+Y1QKtv3Rn7W3mgPxhU9K/ScQsAP7hUibX39j7fakFPskvXusvfa0b4Q" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@4.0.0/dist/js/bootstrap.min.js" integrity="sha384-JZR6Spejh4U02d8jOt6vLEHfe/JQGiRRSQQxSfFWpi1MquVdAyjUar5+76PVCmYl" crossorigin="anonymous"></script>
+
+  <!-- Main JS File -->
+  <script src="assets/js/main.js"></script>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"b7562c01cd654de9a5354d5a98d72255","r":1,"spa":2}' crossorigin="anonymous"></script>
+</body>
+
+</html>

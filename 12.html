@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+  <title> X-Capital Investment Co. LTD</title>
+  <meta name="description" content="" />  
+  <meta name="keywords" content="" />
+
+  <!-- Favicons -->
+  <link rel="icon" type="image/x-icon" href="assets/img/title_logo.png">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link href="image/bg-card-02.png" rel="apple-touch-icon" />
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com" rel="preconnect" />
+  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Raleway:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Nunito:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.0.0/dist/css/bootstrap.min.css"
+    integrity="sha384-Gn5384xqQ1aoWXA+058RXPxPg6fy4IWvTNh0E263XmFcJlSAwiGgFAW/dAiS6JXm" crossorigin="anonymous">
+
+  <!-- Vendor CSS Files -->
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet" />
+  <link href="assets/vendor/aos/aos.css" rel="stylesheet" />
+  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet" />
+  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet" />
+
+  <!-- Main CSS File -->
+  <link href="assets/css/main.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous" />
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+    crossorigin="anonymous"></script>
+
+  <!-- <link rel="stylesheet" href="css/styles.css" /> -->
+  <script src="https://kit.fontawesome.com/your-fontawesome-kit.js" crossorigin="anonymous"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body class="index-page">
+  <header id="header" class="header d-flex align-items-center sticky-top">
+    <div class="container position-relative d-flex align-items-center">
+      <a href="#" class="d-flex align-items-center me-auto" style="width: 400px;">
+        <img src="assets/img/Logo_X_Capitalw.png" style="width: 60%" alt="" />
+      </a>
+      <nav id="navmenu" class="navmenu text-decoration-none">
+        <ul style="gap: 20px;">
+          <li><a href="index.html" style="font-size: 1rem;">Home</a></li>
+          <li class="dropdown">
+            <a href="#" style="font-size: 1rem;">
+              <span>INVESTMENT SECTOR</span>
+              <i class="bi bi-chevron-down toggle-dropdown"></i>
+            </a>
+            <ul>
+              <li><a href="#">Digital Economics</a></li>
+              <li><a href="#">Real Estate</a></li>
+              <li><a href="#">Education</a></li>
+              <li><a href="#">Financial</a></li>
+              <li><a href="#">Agriculture</a></li>
+            </ul>
+          </li>
+          <li><a href="blogs.html" style="font-size: 1rem;">blogs</a></li>
+          <li><a href="about-us.html" style="font-size: 1rem;">About Us</a></li>
+          <li><a href="contact.html" style="font-size: 1rem;">Contact</a></li>
+        </ul>
+        <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
+      </nav>
+
+      <div class="header-social-links">
+        <a href="switchLang/en" class="flag" id="englishFlag">
+          <img src="assets/img/Flag_of_the_United_Kingdom_(1-2).svg (1).png" width="25px" alt="">
+        </a>
+        <a href="switchLang/zh" class="twitter" id="chinaFlag">
+          <img src="assets/img/China.flag.png" width="25px" alt="">
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+  <script>
+    $(document).ready(function () {
+      $('#englishFlag').on('click', function (e) {
+        e.preventDefault();
+        let switchLangUrl = $(this).attr('href');
+        console.log("Switch URL: " + switchLangUrl);
+        $.get(switchLangUrl, function () {
+          window.location.href = "english";
+        }).fail(function () {
+          alert('Please wait a moment');
+        });
+      });
+
+      $('#chinaFlag').on('click', function (e) {
+        e.preventDefault();
+        let switchLangUrl = $(this).attr('href');
+        console.log("Switch URL: " + switchLangUrl);
+        $.get(switchLangUrl, function () {
+          window.location.href = "china";
+        }).fail(function () {
+          alert('Please wait a moment');
+        });
+      });
+    });
+  </script>
+
+  <meta property="og:title" content="Cambodia and China deepen cultural cooperation and work together to promote Khmer civilization">
+  <meta property="og:description" content="[News from this newspaper] On the morning of June 19, the Secretary of State of the Ministry of Cult...">
+  <meta property="og:image" content="images/2025200607061403-1.jpg">
+  <meta property="og:url" content="takeaction-detail/12">
+  <meta property="og:type" content="article">
+
+  <div class=" mt-lg-1 photo-detail page-center row" style="padding: 2rem 2rem 5rem 2rem; margin:auto ; background: #f1f1f1;">
+    <h2 class="fs-2 fw-bold d-inline-block pb-1 mb-4 border-bottom" style="border-bottom: 5px solid #af873c; color: #2d2d2d;">
+      Cambodia and China deepen cultural cooperation and work together to promote Khmer civilization
+    </h2>
+
+    <div class="video-card col-lg-9 col-md-9">
+      <img src="images/2025200607061403-1.jpg" style="padding: 2px; width:100%" alt="Post Image">
+      <img src="post_images/1750404183_1.2.jpg" style="padding: 2px ; width:100%" alt="Post Image">
+      <img src="post_images/1750404183_2.jpg" style="padding: 2px ; width:100%" alt="Post Image">
+      <img src="post_images/1750404183_3.jpg" style="padding: 2px ; width:100%" alt="Post Image">
+
+      <div class="play-button"></div>
+      <h2>
+        Cambodia and China deepen cultural cooperation and work together to promote Khmer civilization
+      </h2>
+      <div class="meta-info">
+        <span>📅 2025-06-20 07:11:26 <small class="text-muted">Publish Date</small></span>
+        <span>📂 <small class="text-muted">Category</small></span>
+      </div>
+      <p class="mt-3 fs-3 text-justify">
+        [News from this newspaper] On the morning of June 19, the Secretary of State of the Ministry of Culture and Fine Arts of Cambodia, Shao Sukun, met with a delegation led by in Phnom Penh on behalf of Minister Ms. Peng Sagena. The two sides held a signing ceremony for a memorandum of understanding in a friendly atmosphere, aiming to establish a long-term strategic cooperative relationship and jointly promote Cambodian culture to the international stage.
+        This cooperation aims to enhance the global influence of Cambodian culture through multiple channels and digital methods, while attracting more international tourists, especially tourists from China, to visit and attract foreign investment in cultural-related projects in Cambodia.
+        Shao Sukun, Secretary of State of the Ministry of Culture and Fine Arts, said at the signing ceremony that X Capital has broad development potential and rich resources. It is believed that with the joint efforts of both parties, the contents of the Memorandum of Understanding (MOU) will be effectively implemented and play a positive role in attracting more Chinese tourists to Cambodia under the background of the &quot;Cambodia-China Tourism Year 2025&quot;.
+        He suggested that Chinese companies could dig deeper and showcase Cambodia&#039;s rich history, culture, natural scenery and humanities through filming movies and documentaries, and promote Cambodian tourism from a more attractive perspective. He pointed out that Cambodia has successfully attracted a large number of European tourists through film and television works in history, so he believes that in the contemporary digital communication environment, film and television content is still an important carrier for promoting cultural communication and tourism development.
+        The Secretary of State emphasized that culture is a bridge connecting people&#039;s hearts, and he hopes that China and Cambodia will take this cooperation as an opportunity to continuously deepen cooperation in the fields of tourism, film and television, digital culture, etc., jointly tell the contemporary expression of Khmer civilization, and help Cambodian culture go global.
+        Ms. Yang Shurong, President of X Capital Investment Co., Ltd., expressed her sincere gratitude to the Ministry of Culture and Art of Cambodia for its long-term support at the signing ceremony. She pointed out that the Ministry of Culture and Art provided professional technical guidance and policy assistance during the preparation of the project, which played a key role in the successful signing of the Memorandum of Understanding and Cooperation.
+        Yang Shurong said that the company attaches great importance to this cooperation and will go all out to promote the implementation of the contents of the MOU and actively participate in promoting Cambodia&#039;s tourism, culture and art resources. At present, the company has established initial contacts with many mainstream Chinese travel agencies, media platforms and cultural institutions, integrating domestic advantageous resources to provide Cambodia with more efficient publicity and promotion channels.
+        She emphasized that Cambodia has a long history of Khmer civilization and unique cultural heritage, and is an important part of the world&#039;s cultural treasure house. X Capital will tell the Cambodian story through digital technology, film and television content, cultural activities and other diversified methods to attract more Chinese tourists to this land where history and beauty blend. At the same time, the company also looks forward to promoting more Chinese companies to pay attention to and participate in the investment and development of Cambodia&#039;s cultural tourism field to achieve mutual benefit and win-win results.
+        According to the signed memorandum of understanding and cooperation, the two parties will cooperate in the following five key areas, namely, 1. Live broadcast promotion: Party B will carry out live broadcasts through platforms such as Douyin and YouTube to promote Cambodian culture and enhance its international influence. 2. Digital entertainment content development: Cooperate to promote the &quot;Digital Angkor Wat&quot; project, produce digital videos and exhibitions, and integrate Cambodian art and cultural heritage into global entertainment content. 3. Exhibition and digitalization projects: Jointly hold Khmer cultural relics exhibitions, digital art exhibitions, etc. to showcase Cambodian history and culture. 4. Performing Arts Exchange: With the support of China, organize Khmer dance troupes to perform in China to promote cultural exchanges. 5. Cultural Heritage Use Authorization: Authorize partners to legally use the images and names of Cambodian cultural relics for non-commercial cultural dissemination and digital creation.
+        This signing marks that the cooperation between Cambodia and China in the cultural field has entered a new stage, and also provides strong support for Cambodian culture to &quot;go global&quot;. Both parties stated that they will continue to expand the depth and breadth of cooperation based on the principles of mutual benefit and win-win and respect for cultural diversity, and jointly create a new situation for cultural exchanges and industrial cooperation.
+      </p>
+    </div>
+
+    <div class="col-lg-3 col-md-3">
+      <div class="detail-right">
+        <a href="takeaction-detail/6">
+          <img src="images/202606090809281747362824_1.jpg" alt="CHAOTIC FEELING">
+        </a>
+        <div class="card-content">
+          <div class="card-text">
+            <div class="title">
+              X Capital Investment Co., Ltd. Visited the company... <!-- Display Chinese title -->
+            </div>
+          </div>
+          <div class="stats"></div>
+        </div>
+      </div>
+
+      <div class="detail-right">
+        <a href="takeaction-detail/7">
+          <img src="images/1744965803_1-1.jpg" alt="CHAOTIC FEELING">
+        </a>
+        <div class="card-content">
+          <div class="card-text">
+            <div class="title">
+              X Capital Investment, signs a Memorandum of Unders... <!-- Display Chinese title -->
+            </div>
+          </div>
+          <div class="stats"></div>
+        </div>
+      </div>
+
+      <div class="detail-right">
+        <a href="takeaction-detail/11">
+          <img src="images/202606090809271747363828_7.jpg" alt="CHAOTIC FEELING">
+        </a>
+        <div class="card-content">
+          <div class="card-text">
+            <div class="title">
+              X Capital Investment, signs a MoU with Manson Life... <!-- Display Chinese title -->
+            </div>
+          </div>
+          <div class="stats"></div>
+        </div>
+      </div>
+
+      <div class="detail-right">
+        <a href="takeaction-detail/12">
+          <img src="images/2025200607061403-1.jpg" alt="CHAOTIC FEELING">
+        </a>
+        <div class="card-content">
+          <div class="card-text">
+            <div class="title">
+              Cambodia and China deepen cultural cooperation and... <!-- Display Chinese title -->
+            </div>
+          </div>
+          <div class="stats"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="gallery-image page-center">
+    <div class="card-photo">
+      <a href="takeaction-detail/6">
+        <img src="images/202606090809281747362824_1.jpg" alt="CHAOTIC FEELING">
+      </a>
+      <div class="card-content">
+        <div class="card-text">
+          <div class="title">
+            X Capital Investment Co., Ltd. Visited the company... <!-- Display Chinese title -->
+          </div>
+        </div>
+        <div class="stats"></div>
+      </div>
+    </div>
+
+    <div class="card-photo">
+      <a href="takeaction-detail/7">
+        <img src="images/1744965803_1-1.jpg" alt="CHAOTIC FEELING">
+      </a>
+      <div class="card-content">
+        <div class="card-text">
+          <div class="title">
+            X Capital Investment, signs a Memorandum of Unders... <!-- Display Chinese title -->
+          </div>
+        </div>
+        <div class="stats"></div>
+      </div>
+    </div>
+
+    <div class="card-photo">
+      <a href="takeaction-detail/11">
+        <img src="images/202606090809271747363828_7.jpg" alt="CHAOTIC FEELING">
+      </a>
+      <div class="card-content">
+        <div class="card-text">
+          <div class="title">
+            X Capital Investment, signs a MoU with Manson Life... <!-- Display Chinese title -->
+          </div>
+        </div>
+        <div class="stats"></div>
+      </div>
+    </div>
+
+    <div class="card-photo">
+      <a href="takeaction-detail/12">
+        <img src="images/2025200607061403-1.jpg" alt="CHAOTIC FEELING">
+      </a>
+      <div class="card-content">
+        <div class="card-text">
+          <div class="title">
+            Cambodia and China deepen cultural cooperation and... <!-- Display Chinese title -->
+          </div>
+        </div>
+        <div class="stats"></div>
+      </div>
+    </div>
+  </div>
+
+   <footer id="footer" class="footer dark-background">
+  <div class="container footer-top">
+    <div class="row gy-4">
+      
+      <!-- About Column -->
+      <div class="col-lg-4 col-md-6 footer-about">
+        <a href="index.html" class="logo d-flex align-items-center">
+          <span class="sitename">X CAPITAL INVESTMENT Co., Ltd.</span>
+        </a>
+        <hr class="footer-divider">
+        <div class="footer-contact">
+          <p class="justify-text">
+            As a Private Limited Company, X CAPITAL INVESTMENT CO., LTD. is initially composed of the shareholders specified in our articles of incorporation. We may welcome additional members in the future. Our company’s legal structure ensures compliance with Cambodian commercial regulations and maintains transparency in our operations.
+          </p>
+        </div>
+        <div class="social-links d-flex gap-3 mt-4">
+          <a href="#" class="fs-2" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+          <a href="#" class="fs-2" aria-label="WeChat"><i class="bi bi-wechat"></i></a>
+          <a href="#" class="fs-2" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+        </div>
+      </div>
+
+      <!-- Information Column (Widened to col-lg-4 for address & email) -->
+      <div class="col-lg-4 col-md-6 footer-links">
+        <h4>Information</h4>
+        <hr class="footer-divider">
+        <ul class="list-unstyled">
+          <li class="mb-2">
+            <a href="tel:+85523868989" class="fs-6 d-flex align-items-center">
+              <img src="assets/img/icons8-phone-50.png" class="footer-icon" alt="Phone">
+              <span>+855 23 86 89 89</span>
+            </a>
+          </li>
+          <li class="mb-2">
+            <a href="mailto:info@xci.com.kh" class="fs-6 d-flex align-items-center">
+              <img src="assets/img/icons8-mail-48.png" class="footer-icon" alt="Email">
+              <span>info@xci.com.kh</span>
+            </a>
+          </li>
+          <li>
+            <a href="#" class="fs-6 d-flex align-items-start">
+              <img src="assets/img/icons8-location-50.png" class="footer-icon mt-1" alt="Location">
+              <span>#190, St. 51, Sangkat Beoung Keng Kang 1, Khan Beoung Keng Kang, Phnom Penh, Cambodia.</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Top Links Column -->
+      <div class="col-lg-2 col-md-6 footer-links">
+        <h4>Top Links</h4>
+        <hr class="footer-divider">
+        <ul class="list-unstyled">
+          <li><a href="#">Project Investment</a></li>
+          <li><a href="#">Contact Us</a></li>
+          <li><a href="#">Our Service</a></li>
+        </ul>
+      </div>
+
+      <!-- Our Terms Column (Adjusted to col-lg-2) -->
+      <div class="col-lg-2 col-md-6 footer-links">
+        <h4>Our Terms</h4>
+        <hr class="footer-divider">
+        <ul class="list-unstyled">
+          <li><a href="#">Terms &amp; Conditions</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Site Maps</a></li>
+        </ul>
+      </div>
+
+    </div>
+  </div>
+</footer>
+
+  <!-- Scroll Top -->
+  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center">
+    <i class="bi bi-arrow-up-short"></i>
+  </a>
+
+  <!-- Preloader -->
+  <div id="preloader"></div>
+
+  <!-- Vendor JS Files -->
+  <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script>
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/vendor/php-email-form/validate.js"></script>
+  <script src="assets/vendor/aos/aos.js"></script>
+  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
+  <script src="assets/vendor/imagesloaded/imagesloaded.pkgd.min.js"></script>
+  <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
+  <script src="assets/vendor/waypoints/noframework.waypoints.js"></script>
+  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/popper.js@1.12.9/dist/umd/popper.min.js"
+    integrity="sha384-ApNbgh9B+Y1QKtv3Rn7W3mgPxhU9K/ScQsAP7hUibX39j7fakFPskvXusvfa0b4Q" crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.0.0/dist/js/bootstrap.min.js"
+    integrity="sha384-JZR6Spejh4U02d8jOt6vLEHfe/JQGiRRSQQxSfFWpi1MquVdAyjUar5+76PVCmYl" crossorigin="anonymous"></script>
+
+  <!-- Main JS File -->
+  <script src="assets/js/main.js"></script>
+  <script type="module"
+    src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092"
+    integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw=="
+    data-cf-beacon='{"version":"2024.11.0","token":"b7562c01cd654de9a5354d5a98d72255","r":1,"spa":2}'
+    crossorigin="anonymous"></script>
+</body>
+
+</html>
